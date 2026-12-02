@@ -1,0 +1,39 @@
+# Agent orchestration - LangGraph workflows and agents
+langgraph
+
+# LangChain ecosystem - community integrations
+langchain-community
+
+# LangChain ecosystem - LLM and embedding model providers
+langchain-openai
+langchain-google-genai
+langchain-groq
+langchain-huggingface
+
+# Vector databases and stores - LangChain integrations
+langchain-faiss
+langchain-pinecone
+langchain-qdrant
+langchain-chroma
+
+# Search tools - LangChain integration
+langchain-tavily
+
+# Hugging Face ecosystem - datasets, models, and embeddings
+datasets
+transformers
+sentence-transformers
+
+# Retrieval and ranking - BM25 keyword search
+rank-bm25
+
+# Document processing - Word and PDF files
+python-dotx
+pymupdf
+pypdf
+
+# Image processing
+pillow
+
+# Data validation and schemas
+pydantic
