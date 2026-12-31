@@ -28,7 +28,7 @@ sentence-transformers
 rank-bm25
 
 # Document processing - Word and PDF files
-python-dotx
+python-docx
 pymupdf
 pypdf
 
