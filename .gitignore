@@ -1,21 +1,8 @@
-# Secrets and local environment configuration
-.env
-.env.*
-
-
-# Python virtual environments
 .venv/
-venv/
-env/
-ENV/
-
-
-
-
-
-# Local editor and operating system files
-.idea/
-.vscode/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+Roadmap.md
 .DS_Store
-._*
 
